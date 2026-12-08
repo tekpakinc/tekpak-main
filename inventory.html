@@ -136,7 +136,7 @@ function fulfillmentMarkup(item){
   if(!isLiveListing(item))return '';
   const name=itemName(item);
   const itemDetails=`Item: ${name}\nItem number: ${item.id}\nQuantity: 1`;
-  const email='mailto:info@tekpakinc.com';
+  const email='mailto:info.tekpak@gmail.com';
   const quoteSubject=encodeURIComponent(`Shipping quote for ${item.id}`);
   const quoteBody=encodeURIComponent(`Hello TEK-PAK,\n\nPlease send me a shipping quote for the item below.\n\n${itemDetails}\nDestination ZIP or postal code: \nDestination country: \n`);
   const pickupSubject=encodeURIComponent(`Pickup appointment for ${item.id}`);
