@@ -71,7 +71,7 @@ let liveInventoryAvailable=false;
 // Checkout links can be supplied by the live inventory feed as paymentUrl/checkoutUrl,
 // or added here with an item ID and the exact displayed price.
 const paypalListings = new Map();
-const publicEmail='mailto:info.tekpak@gmail.com';
+const gmailCompose='https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info.tekpak@gmail.com';
 const gallery=document.getElementById('gallery');
 const galleryTitle=document.getElementById('gallery-title');
 const galleryPhoto=document.getElementById('gallery-photo');
@@ -162,7 +162,7 @@ function emailAction(item,kind,label){
     availability:{subject:`Availability check for ${item.id}`,body:`Hello TEK-PAK,\n\nPlease confirm whether the item below is still available.\n\n${itemDetails}\nPreferred fulfillment: pickup / shipping\n`}
   };
   const message=templates[kind];
-  return `<a href="${publicEmail}?subject=${encodeURIComponent(message.subject)}&amp;body=${encodeURIComponent(message.body)}" aria-label="${esc(label)} for ${esc(name)}">${esc(label)}</a>`;
+  return `<a href="${gmailCompose}&amp;su=${encodeURIComponent(message.subject)}&amp;body=${encodeURIComponent(message.body)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(label)} for ${esc(name)}">${esc(label)}</a>`;
 }
 function purchaseActions(item){
   const state=availabilityState(item);
