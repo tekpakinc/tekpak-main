@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="676 50 673 287" fill="white">
+<title>TEK-PAK Inc.</title>
+<defs>
+<linearGradient id="top" x2="0" y2="1"><stop stop-color="#abe021"/><stop offset=".72" stop-color="#8abd1f"/><stop offset="1" stop-color="#263e0b"/></linearGradient>
+<linearGradient id="green" x2="0" y2="1"><stop stop-color="#a4d625"/><stop offset="1" stop-color="#669d14"/></linearGradient>
+</defs>
+<path fill="url(#top)" d="M867 109C936 24 1072 33 1116 150H1099C1062 62 945 42 867 109Z"/>
+<path fill="url(#top)" transform="rotate(180 996 193.5)" d="M878 153C925 35 1054 29 1114 97C1043 44 937 60 895 153Z"/>
+<path d="M849 150Q875 95 942 82Q890 101 870 150ZM853 244H875Q918 315 998 306Q900 328 853 244Z"/>
+<path d="M679 180L691 161H771L759 180H733V235H711V180ZM774 172L781 161H855L843 180H795V189H853L841 206H795V216H881V235H774ZM859 161H881V189L915 161H945L901 196L948 235H915L881 204V211H859ZM948 191H986V208H948Z"/>
+<path fill="url(#green)" d="M997 180L1010 161H1058C1100 161 1100 215 1058 215H1020V235H998V197H1056C1071 197 1071 180 1056 180ZM1072 235L1116 167Q1130 151 1143 167L1188 235H1106L1118 216H1150L1130 186L1097 235ZM1191 161H1213V190L1246 161H1277L1233 196L1279 235H1246L1213 204V235H1191Z"/>
+<text x="1287" y="235" font-family="Arial,sans-serif" font-weight="bold" font-size="29">INC.</text>
+</svg>
