@@ -73,3 +73,18 @@ h1{font-size:9.5vw}
 main>section:not(.hero){padding:56px 0}
 .process{gap:14px}
 }
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gallery a{position:relative;overflow:hidden;border-radius:12px;background:#0a161d;cursor:zoom-in}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery a:nth-child(4) img,.gallery a:last-child img{object-position:50% 18%}
+.gallery span{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;font-weight:600}
+.gallery span:after{content:"+";color:var(--green);font-size:22px}
+#viewer{background:#07131b;color:white;border:1px solid var(--line);padding:12px;border-radius:12px;width:min(94vw,1080px)}
+#viewer::backdrop{background:#000d}
+#viewer img{display:block;width:100%;height:68vh;height:68dvh;object-fit:contain}
+#viewer form{text-align:right}
+#viewer div{display:flex;align-items:center;justify-content:space-between;text-align:center}
+#viewer button{font:600 17px "Segoe UI",sans-serif;background:transparent;color:var(--green);border:0;min-width:48px;min-height:46px;cursor:pointer}
+body:has(#viewer[open]){overflow:hidden}
+@media(min-width:961px) and (max-width:1180px){.nav-links{gap:16px;font-size:14px}.brand img{width:132px}}
+@media(max-width:800px){.gallery{gap:12px;grid-template-columns:repeat(2,1fr)}.gallery a:first-child{grid-column:span 2}.gallery span{font-size:14px;padding:8px}.gallery span:after{font-size:16px}}

@@ -14,6 +14,7 @@
         <a href="#projects">Projects</a>
         <a href="inventory.html">Inventory</a>
         <a href="#recycling">E-Waste</a>
+        <a href="#team">Our Team</a>
         <a href="#process">How We Work</a>
         <a class="nav-cta" href="mailto:info.tekpak@gmail.com">Contact Us <svg aria-hidden="true"
   class="lucide lucide-arrow-up-right"
@@ -284,6 +285,50 @@
   <path d="M7 17 17 7" />
 </svg>
 </a></div></section>
+<section id="team" aria-labelledby="team-title"><div class="container">
+  <div class="label">Behind the scenes</div>
+  <h2 id="team-title">Our team at work.</h2>
+  <div class="gallery">
+    <a href="photos/motherboard.jpg"><img loading="lazy" src="photos/motherboard.jpg" alt="Technician using a screwdriver on a motherboard at the TEK-PAK bench"><span>Motherboard repair</span></a>
+    <a href="photos/rooftop.jpg"><img loading="lazy" src="photos/rooftop.jpg" alt="Technician fastening a wired mount at the edge of a roof"><span>Rooftop installation</span></a>
+    <a href="photos/workshop.jpg"><img loading="lazy" src="photos/workshop.jpg" alt="Technician in a green TEK-PAK hoodie working on an open laptop"><span>Inside the workshop</span></a>
+    <a href="photos/servers.jpg"><img loading="lazy" src="photos/servers.jpg" alt="Team member giving two thumbs up beside a stack of servers"><span>Server equipment</span></a>
+    <a href="photos/laptop.jpg"><img loading="lazy" src="photos/laptop.jpg" alt="Technician adjusting a small connector inside a laptop"><span>Laptop repair</span></a>
+    <a href="photos/support.jpg"><img loading="lazy" src="photos/support.jpg" alt="Team member wearing a headset and working on a laptop"><span>Technical support</span></a>
+    <a href="photos/phone.jpg"><img loading="lazy" src="photos/phone.jpg" alt="Phone with its screen removed beside precision tools"><span>Phone disassembly</span></a>
+    <a href="photos/bench.jpg"><img loading="lazy" src="photos/bench.jpg" alt="Technician working under a bench light with laptop components exposed"><span>At the repair bench</span></a>
+    <a href="photos/team.jpg"><img loading="lazy" src="photos/team.jpg" alt="Two team members in suits outside Yard House"><span>After hours</span></a>
+  </div>
+  <dialog id="viewer" aria-label="Team photos">
+    <form method="dialog"><button>Close ×</button></form>
+    <img alt="">
+    <div><button type="button" aria-label="Previous photo">←</button><span aria-live="polite"></span><button type="button" aria-label="Next photo">→</button></div>
+  </dialog>
+</div></section>
+<script>
+  const viewer=document.querySelector('#viewer');
+  const photos=[...document.querySelectorAll('#team .gallery a')];
+  let current=0;
+  function showPhoto(i){
+    current=(i+photos.length)%photos.length;
+    const link=photos[current];
+    const image=viewer.querySelector('img');
+    image.src=link.href;
+    image.alt=link.querySelector('img').alt;
+    viewer.querySelector('span').textContent=link.textContent+' · '+(current+1)+' / '+photos.length;
+  }
+  photos.forEach((link,i)=>link.addEventListener('click',event=>{
+    if(!viewer.showModal||event.ctrlKey||event.metaKey||event.shiftKey)return;
+    event.preventDefault();
+    showPhoto(i);
+    viewer.showModal();
+  }));
+  viewer.querySelectorAll('div button').forEach((button,i)=>button.onclick=()=>showPhoto(current+(i?1:-1)));
+  viewer.addEventListener('keydown',event=>{
+    if(event.key==='ArrowLeft')showPhoto(current-1);
+    if(event.key==='ArrowRight')showPhoto(current+1);
+  });
+</script>
 <section id="process"><div class="container"><div class="label">How we work</div><h2>From first conversation to launch.</h2>
 <div class="process"><article class="process-card"><h3>Discover</h3><p>Define the problem, users, workflow, goals, and priorities.</p></article>
 <article class="process-card"><h3>Plan</h3><p>Map the features, experience, architecture, and implementation path.</p></article>
